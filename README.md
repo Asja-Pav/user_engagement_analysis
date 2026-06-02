@@ -14,12 +14,12 @@ The visual layout prioritizes analytical clarity, using a unified, professional 
 ### 1. Default State: Global Market Overview
 When the report is opened, it displays aggregated macro-metrics across all active regions, processing over 21,300 accounts and 255 million sent messages to provide an executive summary of overall platform performance.
 
-![Global Performance Overview](screenshots/01_global_dashboard.pdf)
+![Global Performance Overview](screenshots/01_global_dashboard.png)
 
 ### 2. Interactive State: Local Market Drill-Down (Example: France)
 The geo-spatial map acts as a live dashboard-wide filter. Clicking on a specific region (such as France) instantly triggers a full-page recalculation, allowing regional managers to isolate local KPIs (5th in account rank, 6th in email volume) and evaluate hyper-local weekly trends.
 
-![Filtered Performance - France](screenshots/02_filtered_dashboard.pdf)
+![Filtered Performance - France](screenshots/02_filtered_dashboard.png)
 
 ---
 
